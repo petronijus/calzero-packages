@@ -1,0 +1,7 @@
+[calzero]
+name=calzero
+baseurl=https://petronijus.github.io/calzero-packages/rpm/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://petronijus.github.io/calzero-packages/calzero.asc

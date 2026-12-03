@@ -1,0 +1,20 @@
+Package: calzero
+Architecture: amd64
+Version: 0.18.0-1
+Priority: optional
+Section: utils
+Maintainer: Petr Parkan Janda <petronijus@users.noreply.github.com>
+Installed-Size: 44843
+Depends: libc6 (>= 2.36), libxcb1, libxkbcommon0, libxkbcommon-x11-0, libvulkan1, libwayland-client0, libfontconfig1, libfreetype6, libnotify-bin, xdg-utils
+Recommends: gnome-keyring | kwalletmanager | keepassxc
+Filename: pool/main/c/calzero/calzero_0.18.0-1_amd64.deb
+Size: 20158506
+MD5sum: cd5b2f95f5d868cafe46d7fbe4d5cbc4
+SHA1: fb08a2f0a449075ac2efeb3b04407416596d49ba
+SHA256: f8629c9288a478ab3aeec8881fc07253d7fed3cfe5a8c893534fbd6de40f31c3
+SHA512: 0a53d229f817ff1051defb08d38d601d127df4c1188963079d6e5004615ccda45c1429511f7b2f8856c030b036851cea7a207b50022bce64c62e2673f642ae5f
+Homepage: https://github.com/petronijus/calzero
+Description: Keyboard-first Google Calendar client for the Linux desktop.
+ Dense week and day views, fast event creation and editing from the
+ keyboard, guests and availability, for several Google accounts.
+

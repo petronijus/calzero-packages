@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 02 Dec 2026 23:59:34 +0000
+Description: calzero, a keyboard-first Google Calendar client
+Label: calzero
+Origin: calzero
+Suite: stable
+MD5Sum:
+ ee9aad984392b8a4dc367d4ca549de4b             1017 main/binary-amd64/Packages
+ 1ce211ff68af8b5c0f63ab10bc8ca052              689 main/binary-amd64/Packages.gz
+ 95875eaa05a808eec050e2d75d190423             1017 main/binary-arm64/Packages
+ d32d1da2b22b78bc0559e3828621602c              686 main/binary-arm64/Packages.gz
+SHA1:
+ 72a7ff88b467d33dab0acca5d4cc1ad87a3bd754             1017 main/binary-amd64/Packages
+ 3178df660b3a53e63c84c8727da2cd8f3e5ee201              689 main/binary-amd64/Packages.gz
+ 7dfda26ca521b68a80ac45475cbd354ae50c1846             1017 main/binary-arm64/Packages
+ 6641573f6821a4b58c20db3a29eb3459c0c4c78f              686 main/binary-arm64/Packages.gz
+SHA256:
+ abfe76c582294eaaf6e596683f63fda0cfa2b73c3df82721131c72ed41e1249c             1017 main/binary-amd64/Packages
+ 9bb30557b4e018204066382d8915dd39f4f3404ab350829b1c0ac3041a8e0690              689 main/binary-amd64/Packages.gz
+ 20552f574053df6937cc36d0785c3d3d82f6fa2d42d33ef379ba2169363b1f18             1017 main/binary-arm64/Packages
+ 465607caf52d738b5deeac3f2abe45b15960c633684832b8d884994650ed62c1              686 main/binary-arm64/Packages.gz
+SHA512:
+ 1b553ef8b35d92a57f0b16ec3e0c6c045db21dc8ed4f3475ffc5deb01a32433c0ab7fc314a53e457d810e61b1ac5212b8e4827f1c4dc1409dbe6ae3f98876f8c             1017 main/binary-amd64/Packages
+ 5d8e7803397eaca5ffd2eef0b7055204d3d4674934b31f861329a22eff69ca81111ef3a64cefb6258f3c74af46ab95fd9408462b478f1daa133c52574feb7f42              689 main/binary-amd64/Packages.gz
+ 9719942933733edc0931104a1cc731a6ddbbe5c654394b7ac5ea889f44263e3f9c5ae3a97d42ce664e54f62fe629f2afe4e53cc736e3e472a76a75a75110b806             1017 main/binary-arm64/Packages
+ 1a49510d241b8b83823f3560cad9a6222d212120c9b0e8e89808e45d2408bc659d7210a8e5fc94a536e2bd2568a6eb8e07b9291c663eab1908222f39a00e15e2              686 main/binary-arm64/Packages.gz
