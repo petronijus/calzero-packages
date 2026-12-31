@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 09:04:27 +0000
+Description: calzero, a keyboard-first Google Calendar client
+Label: calzero
+Origin: calzero
+Suite: stable
+MD5Sum:
+ dff5fd431fb165b003df80ba4f14fca5             1017 main/binary-amd64/Packages
+ 4189fd147ad69b0cafe83e683a10d840              690 main/binary-amd64/Packages.gz
+ 98635589ce452b5a9e29f3fda89ef697             1017 main/binary-arm64/Packages
+ 926130463240cc521c6615a3c41ddf54              689 main/binary-arm64/Packages.gz
+SHA1:
+ dc5eb1d7e99d7b156bb67c3b59b4e176d751ddce             1017 main/binary-amd64/Packages
+ 69a242b8e256095d975eafd7ccf809d1b9b7be48              690 main/binary-amd64/Packages.gz
+ 6bc1d0c53c3c57e22ba340e7a4c487813d4cabdb             1017 main/binary-arm64/Packages
+ 2d562cde14ccf5994c2c70ec0aa9421c6eb16462              689 main/binary-arm64/Packages.gz
+SHA256:
+ 60e65be59b8c730e83e4cf06a74a3b409dbd404700afeb510575b7b3b5b3eb91             1017 main/binary-amd64/Packages
+ 0ffb26c9312a2926080b34514262f0e066bf45aa0c868fd9f4575c1cbb4e3cc2              690 main/binary-amd64/Packages.gz
+ 02b8ecfeafb48703f2b6a3ac237a498726b5b0f127123c2d7c5935b8d34d744f             1017 main/binary-arm64/Packages
+ 611f8a3f0c7f2890ed2ddc3d4275431931f577ed7b959ff711e93cc104993bf7              689 main/binary-arm64/Packages.gz
+SHA512:
+ ddd032bef583e7b32170ec9ed00ee215d72fac31c830414100496e833c46ccf87637543ee8e0820d147fb9835fd947f07dbbcb9ad9e5515834d11efc80ca17b7             1017 main/binary-amd64/Packages
+ f6d22ce6b0c266851d568b34be368a9b685c79fcc32fdc26b2a464743bcd49074821bc27888ad0074e57cd423f7283245fcbddbb9008d0e6ab3f849b2c6853a3              690 main/binary-amd64/Packages.gz
+ 6dbd0d6f830d52ed705f4fcb8794fe3eca09f2996fa8f8532fd0f1feb9e8f49716ef28275fe13b8a2779d28bedf6a5eac74f94765aa0301b3ab36284a691a487             1017 main/binary-arm64/Packages
+ 100976e97783d968228cae31c3e329cfb3a51db3c00e7dd18cc1282cc929191c46c2be7f4f4b93b76956cf4601dfa75b6972de08b73774740b89446bfae2db72              689 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEFk4ifhgQTR1NrE+Wk+QtAxcNhx4FAms2GpsACgkQk+QtAxcN
+hx72qBAAiECLYEGB1qANDbjSzaNbjfjcaEyYee6htlYWuKrCf/TOxbJjHT1J4Ct8
+rGJlwwwccPy3hzUrnSDuuPJ5M0WPyLGFwf4xCDOvluQDtBIMlAPdlhRhZkJLOThp
+RhuN6hnT05svVuBLiEi6knDe31YRQXHCEK62Xay0DksYMuxqZv3Bt/cElxK86A5g
+QrGdw/BGmpHZwK/sBsiT6T20fx6dW+S98yoXK9y8oihRSv+H4SnGL9vzcw46ZluV
+4nev6E0/nCDusQu1MC5H+tblgl3lqSXZbNoRQ0WzqgK6qf7HRBizW9kCdzRe7PvO
+JyHte/OzPd4j3EFxqZNPq0YVWyjEH1uQXLl9CEbtTfLBWqNxDnHYKNw31KrCW0u/
+yzFxGl4ZXMDDf74SZ+7YufbRS8RC2SP5ykf+JAhHgxRPuFYl1vJDFcFzVMpbQ/KF
+NCGd2LYzOFj+IhbW+q7LWOSoBciS+fJL4kQ7OhBDRLSOGMBN/i7W0psgkAPwUslD
+QsCAzb5dss+E0KRkJ+A2zxMxNtG6aJAVnPzDoiiud4OZ/9QRvRz5b01ayM1SQtGd
+CoAZDrVagKuF18R2heZ2ZdF2fd8xhnWJyz0+wPq8ciP5vwyx0ybWJnQG+qgzpK9P
+m6HshVeRVfaX8pT+HOvyyh6annUdOFjTS/A/xeexS1MR8WJyXSM=
+=rluR
+-----END PGP SIGNATURE-----
